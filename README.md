@@ -1,19 +1,17 @@
 # my note
 
-اپلیکیشن یادداشت‌برداری اندروید با Kotlin و Jetpack Compose.
+A small Persian Android notes app built with Kotlin and Jetpack Compose.
 
-## امکانات نسخه آغازین
-- ساخت و ویرایش یادداشت
-- حذف یادداشت
-- جست‌وجوی عنوان و متن
-- کارت‌های رنگی
-- تغییر تم روشن/تاریک
-- ساخت APK با GitHub Actions
+## Features
+- Add, edit, delete, and search notes
+- Notes saved locally on the device
+- Light and dark themes
+- GitHub Actions workflow to build a debug APK
 
-## ساخت APK
-پس از قراردادن پروژه در مخزن GitHub:
-1. به زبانه Actions بروید.
-2. گردش‌کار `Build Android APK` را اجرا کنید یا پس از push به شاخه `main` منتظر بمانید.
-3. از بخش Artifacts فایل `my-note-debug-apk` را دریافت کنید.
+## Build
+The GitHub Actions workflow builds the APK on pushes to `main` or can be started manually from the Actions tab.
 
-> این نسخه اولیه است: یادداشت‌ها فعلاً فقط در حافظه برنامه نگهداری می‌شوند. همگام‌سازی ابری Firebase و Key Island سیستمی در مرحله بعد اضافه می‌شوند.
+The APK is uploaded as an artifact named `my-note-debug-apk`.
+
+## Current limitations
+This starter stores notes locally on the device. Cloud sync and the system-wide Key Island overlay are not included yet.
